@@ -69,7 +69,7 @@ public class AddNewCarTest extends ApplicationManager {
                 .serialNumber(RandomUtils.generateString(6))
                 .pricePerDay(25.5)
                 .about("about")
-                .image("IMG_0467.PNG")
+                .image("car.PNG")
                 .build();
         letCarWorkPage.typeAddCarForm(car);
         Assert.assertTrue(letCarWorkPage.isWrongAddressMessageVisible());
@@ -294,7 +294,7 @@ public class AddNewCarTest extends ApplicationManager {
                 .serialNumber(RandomUtils.generateString(6))
                 .pricePerDay(-1.3)
                 .about("about")
-                .image("IMG_0467.PNG")
+                .image("car.PNG")
                 .build();
         letCarWorkPage.typeAddCarForm(car);
         Assert.assertTrue(letCarWorkPage.isPriceMustBePositiveMessageVisible());

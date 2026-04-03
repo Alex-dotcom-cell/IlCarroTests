@@ -101,17 +101,23 @@ public class LetCarWorkPage extends BasePage{
     }
 
     private void addPhoto(String fileName) {
-        inputFile.sendKeys(
-                new File("src/test/resources/photos/"
-                        + File.separator + fileName).getAbsolutePath());
-
+        if (fileName != null && !fileName.isEmpty()) {
+            // Формируем путь к файлу в папке resources/photos
+            File photoFile = new File("src/test/resources/photos/" + fileName);
+            if (photoFile.exists()) {
+                inputFile.sendKeys(photoFile.getAbsolutePath());
+            } else {
+                System.out.println("Файл не найден: " + photoFile.getAbsolutePath());
+            }
+        }
     }
 
     private void typeFuel(String fuel) {
-        if (fuel != null && !fuel.isEmpty()) {
+        if (fuel != null && !fuel.trim().isEmpty()) { // добавила trim()
             Select select = new Select(selectFuel);
             select.selectByValue(fuel);
         }
+        // если пусто — просто пропускаем выбор топлива
     }
 
     public boolean isSubmitButtonEnabled() {

@@ -1,0 +1,1260 @@
+13:14:49.842 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /Users/aleksandrkarpov/Library/Caches/JetBrains/IntelliJIdea2025.3/temp-testng-customsuite.xml
+
+13:14:49.851 [main] INFO  utils.TestNGListener - start testing -- Fri Mar 06 13:14:49 CET 2026==========
+13:14:52.769 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:14:52.778 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:14:52.826 [main] INFO  utils.WDListener - click on the element -->a
+13:14:52.827 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:14:52.907 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7f5eae0f
+13:14:52.909 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:14:52.909 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:14:52.949 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5833f5cd
+13:14:52.951 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:14:52.951 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:14:52.999 [main] INFO  utils.WDListener - click on the element -->a
+13:14:53.004 [main] INFO  manager.ApplicationManager - test data --->Car(city=Haifa, manufacture= , model=Astra, year=2024, fuel=Gas, seats=5, carClass=A, serialNumber=SN-12345, pricePerDay=200.45, about=null, image=null, fillSeats=false, isFillPrice=false)
+13:14:53.005 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:14:53.035 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@f288c14
+13:14:53.038 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:14:53.038 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:14:53.068 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1a87b51
+13:14:53.072 [main] INFO  utils.WDListener - use sendKeys input---> [ ]
+13:14:53.072 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:14:53.101 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@e9dc4d0
+13:14:53.104 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:14:53.104 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:14:53.132 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4e1ce44
+13:14:53.135 [main] INFO  utils.WDListener - use sendKeys input---> [2024]
+13:14:53.135 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:53.160 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@42714a7
+13:14:53.162 [main] INFO  utils.WDListener - use sendKeys select---> [Gas]
+13:14:53.163 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:53.172 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:53.181 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:53.191 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:53.217 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:14:53.243 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4f668f29
+13:14:53.247 [main] INFO  utils.WDListener - use sendKeys input---> [5]
+13:14:53.247 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:14:53.280 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3f725306
+13:14:53.282 [main] INFO  utils.WDListener - use sendKeys input---> [A]
+13:14:53.283 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:14:53.316 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3b4d50b
+13:14:53.319 [main] INFO  utils.WDListener - use sendKeys input---> [SN-12345]
+13:14:53.319 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:14:53.354 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1442f788
+13:14:53.357 [main] INFO  utils.WDListener - use sendKeys input---> [200.45]
+13:14:53.357 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:14:53.375 [main] INFO  utils.TestNGListener - failed test -- AddNewCarTest.addNewCarNegativeTest(dto.Car)[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:14:56.019 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:14:56.020 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:14:56.058 [main] INFO  utils.WDListener - click on the element -->a
+13:14:56.059 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:14:56.129 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@48b4a043
+13:14:56.131 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:14:56.131 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:14:56.161 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@54e02f6a
+13:14:56.163 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:14:56.163 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:14:56.205 [main] INFO  utils.WDListener - click on the element -->a
+13:14:56.206 [main] INFO  manager.ApplicationManager - test data --->Car(city=Haifa, manufacture=Ford, model= , year=2024, fuel=Gas, seats=5, carClass=A, serialNumber=SN-123451, pricePerDay=200.45, about=null, image=null, fillSeats=false, isFillPrice=false)
+13:14:56.206 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:14:56.234 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@544e8149
+13:14:56.237 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:14:56.237 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:14:56.266 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@47be0f9b
+13:14:56.268 [main] INFO  utils.WDListener - use sendKeys input---> [Ford]
+13:14:56.269 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:14:56.295 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3291b443
+13:14:56.297 [main] INFO  utils.WDListener - use sendKeys input---> [ ]
+13:14:56.297 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:14:56.322 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@60b34931
+13:14:56.323 [main] INFO  utils.WDListener - use sendKeys input---> [2024]
+13:14:56.323 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:56.349 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@9b9a327
+13:14:56.351 [main] INFO  utils.WDListener - use sendKeys select---> [Gas]
+13:14:56.351 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:56.359 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:56.366 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:56.374 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:56.393 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:14:56.415 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4b0b64cc
+13:14:56.417 [main] INFO  utils.WDListener - use sendKeys input---> [5]
+13:14:56.417 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:14:56.455 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@767f6ee7
+13:14:56.457 [main] INFO  utils.WDListener - use sendKeys input---> [A]
+13:14:56.458 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:14:56.487 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@47406941
+13:14:56.490 [main] INFO  utils.WDListener - use sendKeys input---> [SN-123451]
+13:14:56.490 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:14:56.518 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4693a9ef
+13:14:56.522 [main] INFO  utils.WDListener - use sendKeys input---> [200.45]
+13:14:56.522 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:14:56.538 [main] INFO  utils.TestNGListener - failed test -- AddNewCarTest.addNewCarNegativeTest(dto.Car)[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:14:59.245 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:14:59.246 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:14:59.286 [main] INFO  utils.WDListener - click on the element -->a
+13:14:59.287 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:14:59.364 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@62b93086
+13:14:59.366 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:14:59.366 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:14:59.396 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2da16263
+13:14:59.398 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:14:59.398 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:14:59.438 [main] INFO  utils.WDListener - click on the element -->a
+13:14:59.439 [main] INFO  manager.ApplicationManager - test data --->Car(city=Haifa, manufacture=Ford, model=Astra, year=2027, fuel=Gas, seats=5, carClass=A, serialNumber=SN-123452, pricePerDay=200.45, about=null, image=null, fillSeats=false, isFillPrice=false)
+13:14:59.439 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:14:59.469 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@30893e08
+13:14:59.472 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:14:59.472 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:14:59.501 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@14fded9d
+13:14:59.505 [main] INFO  utils.WDListener - use sendKeys input---> [Ford]
+13:14:59.505 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:14:59.531 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@39ffda4a
+13:14:59.533 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:14:59.533 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:14:59.559 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4d0e54e0
+13:14:59.562 [main] INFO  utils.WDListener - use sendKeys input---> [2027]
+13:14:59.562 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:59.588 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@273a5a8a
+13:14:59.591 [main] INFO  utils.WDListener - use sendKeys select---> [Gas]
+13:14:59.591 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:59.598 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:59.606 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:59.613 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:14:59.632 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:14:59.656 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6968c1d6
+13:14:59.667 [main] INFO  utils.WDListener - use sendKeys input---> [5]
+13:14:59.668 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:14:59.694 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4b0bd001
+13:14:59.697 [main] INFO  utils.WDListener - use sendKeys input---> [A]
+13:14:59.698 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:14:59.729 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3b4825f0
+13:14:59.731 [main] INFO  utils.WDListener - use sendKeys input---> [SN-123452]
+13:14:59.732 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:14:59.760 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@343e225a
+13:14:59.763 [main] INFO  utils.WDListener - use sendKeys input---> [200.45]
+13:14:59.763 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:14:59.780 [main] INFO  utils.TestNGListener - failed test -- AddNewCarTest.addNewCarNegativeTest(dto.Car)[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:02.319 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:02.320 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:02.361 [main] INFO  utils.WDListener - click on the element -->a
+13:15:02.361 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:02.433 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7f353a0f
+13:15:02.435 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:02.435 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:02.464 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@47248a48
+13:15:02.466 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:02.466 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:02.506 [main] INFO  utils.WDListener - click on the element -->a
+13:15:02.507 [main] INFO  manager.ApplicationManager - test data --->Car(city=Haifa, manufacture=Ford, model=Astra, year=2024, fuel= , seats=5, carClass=A, serialNumber=SN-123453, pricePerDay=200.45, about=null, image=null, fillSeats=false, isFillPrice=false)
+13:15:02.507 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:02.536 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@664632e9
+13:15:02.538 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:02.538 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:02.565 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6e829e50
+13:15:02.567 [main] INFO  utils.WDListener - use sendKeys input---> [Ford]
+13:15:02.567 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:02.594 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@134f8ef6
+13:15:02.596 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:02.596 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:02.621 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@26865482
+13:15:02.623 [main] INFO  utils.WDListener - use sendKeys input---> [2024]
+13:15:02.623 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:02.677 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@2a47597
+13:15:02.680 [main] INFO  utils.WDListener - use sendKeys select---> [ ]
+13:15:02.680 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:02.688 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:02.698 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:02.707 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:02.718 [main] INFO  utils.TestNGListener - failed test -- AddNewCarTest.addNewCarNegativeTest(dto.Car)[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:05.679 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:05.680 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:05.728 [main] INFO  utils.WDListener - click on the element -->a
+13:15:05.729 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:05.804 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@562919fe
+13:15:05.808 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:05.809 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:05.844 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5b1efaaf
+13:15:05.846 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:05.846 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:05.893 [main] INFO  utils.WDListener - click on the element -->a
+13:15:05.893 [main] INFO  manager.ApplicationManager - test data --->Car(city=Haifa, manufacture=Ford, model=Astra, year=2024, fuel=Gas, seats=5, carClass=A, serialNumber=SN-12345, pricePerDay=200.45, about=null, image=null, fillSeats=false, isFillPrice=false)
+13:15:05.894 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:05.922 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7b222230
+13:15:05.924 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:05.924 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:05.952 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1d7eb170
+13:15:05.954 [main] INFO  utils.WDListener - use sendKeys input---> [Ford]
+13:15:05.954 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:05.983 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@44592c39
+13:15:05.986 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:05.986 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:06.009 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@57e5396b
+13:15:06.011 [main] INFO  utils.WDListener - use sendKeys input---> [2024]
+13:15:06.011 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:06.035 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@592ca48c
+13:15:06.037 [main] INFO  utils.WDListener - use sendKeys select---> [Gas]
+13:15:06.037 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:06.045 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:06.052 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:06.060 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:06.080 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:06.110 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@616a06e3
+13:15:06.112 [main] INFO  utils.WDListener - use sendKeys input---> [5]
+13:15:06.113 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:06.143 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3dc68586
+13:15:06.145 [main] INFO  utils.WDListener - use sendKeys input---> [A]
+13:15:06.145 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:06.177 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4a6c0f38
+13:15:06.180 [main] INFO  utils.WDListener - use sendKeys input---> [SN-12345]
+13:15:06.180 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:06.211 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4b195203
+13:15:06.213 [main] INFO  utils.WDListener - use sendKeys input---> [200.45]
+13:15:06.214 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:06.236 [main] INFO  utils.TestNGListener - failed test -- AddNewCarTest.addNewCarNegativeTest(dto.Car)[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:09.152 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:09.154 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:09.204 [main] INFO  utils.WDListener - click on the element -->a
+13:15:09.205 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:09.289 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@61394494
+13:15:09.291 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:09.291 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:09.327 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3caee3a8
+13:15:09.329 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:09.329 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:09.372 [main] INFO  utils.WDListener - click on the element -->a
+13:15:09.374 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:09.397 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5a7b309b
+13:15:09.399 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:15:09.399 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:09.427 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@93bf0e0
+13:15:09.429 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:09.430 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:09.457 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@272778ae
+13:15:09.460 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:09.460 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:09.484 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4a1a412e
+13:15:09.487 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:09.487 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:09.509 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@4a22e4d7
+13:15:09.512 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:09.512 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:09.518 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:09.530 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:09.538 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:09.558 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:09.584 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7af327e3
+13:15:09.585 [main] INFO  utils.WDListener - use sendKeys input---> [4]
+13:15:09.585 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:09.623 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2d22d3b1
+13:15:09.625 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:09.625 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:09.658 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@50cbcca7
+13:15:09.661 [main] INFO  utils.WDListener - use sendKeys input---> [vok9r1]
+13:15:09.661 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:09.696 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@437281c5
+13:15:09.699 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:09.700 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:09.731 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@35d7386b
+13:15:09.734 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:09.734 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:09.766 [main] INFO  utils.WDListener - click on the element -->button
+13:15:09.766 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Wrong address ']
+13:15:09.781 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:09.790 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestEmptyCity()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:12.856 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:12.856 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:12.897 [main] INFO  utils.WDListener - click on the element -->a
+13:15:12.897 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:12.986 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7f51f588
+13:15:12.988 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:12.988 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:13.021 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@63dda940
+13:15:13.022 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:13.022 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:13.064 [main] INFO  utils.WDListener - click on the element -->a
+13:15:13.064 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:13.093 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@25214797
+13:15:13.095 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:13.095 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:13.119 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@58164e9a
+13:15:13.122 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:13.122 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:13.145 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@10e56da9
+13:15:13.146 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:13.146 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:13.171 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@11c7a0b4
+13:15:13.173 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:13.173 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:13.194 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@61808ecd
+13:15:13.196 [main] INFO  utils.WDListener - use sendKeys select---> []
+13:15:13.196 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:13.228 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@56da96b3
+13:15:13.230 [main] INFO  utils.WDListener - use sendKeys input---> [4]
+13:15:13.230 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:13.259 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@25ae1f80
+13:15:13.261 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:13.261 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:13.288 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2fac80a8
+13:15:13.290 [main] INFO  utils.WDListener - use sendKeys input---> [xl3jre]
+13:15:13.290 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:13.313 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6e068ac9
+13:15:13.315 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:13.315 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:13.347 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@451816fd
+13:15:13.351 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:13.351 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:13.385 [main] INFO  utils.WDListener - click on the element -->button
+13:15:13.385 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Fuel is required ']
+13:15:13.398 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:13.408 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestEmptyFuel()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:16.615 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:16.615 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:16.656 [main] INFO  utils.WDListener - click on the element -->a
+13:15:16.656 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:16.723 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@44084713
+13:15:16.725 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:16.725 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:16.753 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7dd45c93
+13:15:16.755 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:16.755 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:16.798 [main] INFO  utils.WDListener - click on the element -->a
+13:15:16.799 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:16.830 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@34549979
+13:15:16.832 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:16.832 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:16.855 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@74707df8
+13:15:16.858 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:15:16.858 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:16.884 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@59a2d756
+13:15:16.886 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:16.886 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:16.910 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@78eafad
+13:15:16.912 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:16.912 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:16.936 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@7686f701
+13:15:16.938 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:16.939 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:16.945 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:16.953 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:16.962 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:16.981 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:17.004 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@13234ac9
+13:15:17.013 [main] INFO  utils.WDListener - use sendKeys input---> [4]
+13:15:17.013 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:17.044 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@733fae8
+13:15:17.046 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:17.046 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:17.076 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@284d4885
+13:15:17.079 [main] INFO  utils.WDListener - use sendKeys input---> [2c5k39]
+13:15:17.079 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:17.107 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@531ec2ca
+13:15:17.110 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:17.110 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:17.145 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@702096ef
+13:15:17.148 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:17.148 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:17.181 [main] INFO  utils.WDListener - click on the element -->button
+13:15:17.181 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Make is required ']
+13:15:17.194 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:17.203 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestEmptyManufacture()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:19.954 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:19.957 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:20.000 [main] INFO  utils.WDListener - click on the element -->a
+13:15:20.000 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:20.064 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@37986daf
+13:15:20.066 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:20.066 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:20.095 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1e5aacd9
+13:15:20.097 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:20.097 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:20.134 [main] INFO  utils.WDListener - click on the element -->a
+13:15:20.134 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:20.167 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@238ad211
+13:15:20.169 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:20.169 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:20.196 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6f68756d
+13:15:20.199 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:20.199 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:20.224 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@51e94b7d
+13:15:20.226 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:15:20.226 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:20.250 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4348fa35
+13:15:20.252 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:20.252 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:20.279 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@4a105556
+13:15:20.281 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:20.281 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:20.288 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:20.296 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:20.303 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:20.322 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:20.345 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2570b316
+13:15:20.347 [main] INFO  utils.WDListener - use sendKeys input---> [4]
+13:15:20.347 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:20.384 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7827d7b
+13:15:20.387 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:20.387 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:20.416 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@430d3021
+13:15:20.418 [main] INFO  utils.WDListener - use sendKeys input---> [6zjoe4]
+13:15:20.418 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:20.447 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@336d28a1
+13:15:20.449 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:20.449 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:20.480 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1e8bccfb
+13:15:20.482 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:20.483 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:20.516 [main] INFO  utils.WDListener - click on the element -->button
+13:15:20.516 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Wrong address ']
+13:15:20.530 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:20.539 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestEmptyModel()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:23.630 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:23.630 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:23.670 [main] INFO  utils.WDListener - click on the element -->a
+13:15:23.670 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:23.739 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@47b961e2
+13:15:23.745 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:23.745 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:23.774 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@e8c84eb
+13:15:23.776 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:23.776 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:23.818 [main] INFO  utils.WDListener - click on the element -->a
+13:15:23.819 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:23.849 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1b632442
+13:15:23.851 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:23.852 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:23.878 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@22429a11
+13:15:23.881 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:23.881 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:23.908 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3b347439
+13:15:23.910 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:23.910 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:23.934 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2375a976
+13:15:23.935 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:23.936 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:23.960 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@27fc0217
+13:15:23.961 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:23.961 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:23.967 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:23.973 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:23.980 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:23.998 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:24.020 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@26d7cb0d
+13:15:24.022 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:15:24.022 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:24.055 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@45f241df
+13:15:24.057 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:24.058 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:24.084 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3aca2579
+13:15:24.086 [main] INFO  utils.WDListener - use sendKeys input---> [s7l5p4]
+13:15:24.086 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:24.112 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4cd8db31
+13:15:24.114 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:24.114 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:24.146 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3275a47f
+13:15:24.150 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:24.150 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:24.194 [main] INFO  utils.WDListener - click on the element -->button
+13:15:24.194 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Number of seats is required ']
+13:15:24.207 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:24.217 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestEmptySeats()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:27.098 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:27.100 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:27.146 [main] INFO  utils.WDListener - click on the element -->a
+13:15:27.147 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:27.219 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2cebf82f
+13:15:27.221 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:27.221 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:27.251 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@66682e8f
+13:15:27.253 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:27.253 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:27.296 [main] INFO  utils.WDListener - click on the element -->a
+13:15:27.297 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:27.326 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7165bde6
+13:15:27.328 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:27.328 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:27.354 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@626df173
+13:15:27.357 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:27.357 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:27.385 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2f262474
+13:15:27.387 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:27.387 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:27.409 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2fca282c
+13:15:27.411 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:15:27.411 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:27.435 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@29ccab93
+13:15:27.437 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:27.437 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:27.444 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:27.452 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:27.459 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:27.476 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:27.509 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@64508788
+13:15:27.512 [main] INFO  utils.WDListener - use sendKeys input---> [4]
+13:15:27.512 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:27.539 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@70e1aa20
+13:15:27.542 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:27.542 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:27.568 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3e61cffd
+13:15:27.569 [main] INFO  utils.WDListener - use sendKeys input---> [syn2nv]
+13:15:27.569 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:27.595 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@19d76106
+13:15:27.598 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:27.598 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:27.629 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@77b22b05
+13:15:27.631 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:27.631 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:27.665 [main] INFO  utils.WDListener - click on the element -->button
+13:15:27.665 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Year required ']
+13:15:27.679 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:27.687 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestEmptyYear()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:30.526 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:30.526 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:30.572 [main] INFO  utils.WDListener - click on the element -->a
+13:15:30.573 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:30.642 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3a239dac
+13:15:30.644 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:30.644 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:30.672 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7c8b37a8
+13:15:30.675 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:30.675 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:30.721 [main] INFO  utils.WDListener - click on the element -->a
+13:15:30.722 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:30.753 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@10f10230
+13:15:30.756 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:30.756 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:30.784 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@350e3fb4
+13:15:30.786 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:30.786 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:30.812 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@343727b5
+13:15:30.814 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:30.814 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:30.839 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@14b96c1e
+13:15:30.842 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:30.842 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:30.866 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@629600d7
+13:15:30.868 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:30.868 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:30.875 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:30.881 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:30.888 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:30.905 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:30.928 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6d5de79a
+13:15:30.930 [main] INFO  utils.WDListener - use sendKeys input---> [2]
+13:15:30.930 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:30.958 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@446cc036
+13:15:30.959 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:15:30.959 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:30.986 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@32cde414
+13:15:30.989 [main] INFO  utils.WDListener - use sendKeys input---> [upuau6]
+13:15:30.989 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:31.019 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@74d53d63
+13:15:31.022 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:31.022 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:31.051 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6eadd342
+13:15:31.053 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:31.053 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:31.092 [main] INFO  utils.WDListener - click on the element -->button
+13:15:31.092 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Car class is required ']
+13:15:31.103 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:31.112 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestWithEmptyCarClass()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:34.440 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:34.441 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:34.509 [main] INFO  utils.WDListener - click on the element -->a
+13:15:34.510 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:34.579 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@47666b39
+13:15:34.581 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:34.581 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:34.609 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@464d60fb
+13:15:34.612 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:34.612 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:34.654 [main] INFO  utils.WDListener - click on the element -->a
+13:15:34.655 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:34.683 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@363ba634
+13:15:34.685 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:34.685 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:34.712 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@27d6467
+13:15:34.715 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:34.715 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:34.742 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@19f1f330
+13:15:34.745 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:34.745 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:34.769 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6a0ee80
+13:15:34.771 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:34.771 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:34.793 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@3450bd13
+13:15:34.795 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:34.796 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:34.801 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:34.807 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:34.813 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:34.830 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:34.865 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1504b493
+13:15:34.867 [main] INFO  utils.WDListener - use sendKeys input---> [2]
+13:15:34.868 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:34.904 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@73ff7a54
+13:15:34.906 [main] INFO  utils.WDListener - use sendKeys input---> [A]
+13:15:34.906 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:34.934 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@53da2aec
+13:15:34.937 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:15:34.937 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:34.967 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@593354fa
+13:15:34.971 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:34.971 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:35.002 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@52f118aa
+13:15:35.005 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:35.005 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:35.041 [main] INFO  utils.WDListener - click on the element -->button
+13:15:35.041 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()='Car registration number is required']
+13:15:35.055 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:35.063 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestWithEmptyCarRegistrationNumber()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:37.936 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:37.937 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:37.984 [main] INFO  utils.WDListener - click on the element -->a
+13:15:37.984 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:38.061 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2696b687
+13:15:38.067 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:38.067 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:38.095 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3f6a9ba0
+13:15:38.096 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:38.096 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:38.134 [main] INFO  utils.WDListener - click on the element -->a
+13:15:38.134 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:38.168 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4a0c04ab
+13:15:38.171 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:38.171 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:38.199 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@55e88bc
+13:15:38.201 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:38.201 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:38.228 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@268e30d4
+13:15:38.230 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:38.231 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:38.255 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@19b3d3a4
+13:15:38.257 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:38.257 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:38.279 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@4b7c0f39
+13:15:38.281 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:38.281 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:38.288 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:38.294 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:38.300 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:38.318 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:38.341 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@73905dff
+13:15:38.343 [main] INFO  utils.WDListener - use sendKeys input---> [2]
+13:15:38.343 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:38.376 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@43201f84
+13:15:38.378 [main] INFO  utils.WDListener - use sendKeys input---> [A]
+13:15:38.379 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:38.406 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@656672fb
+13:15:38.408 [main] INFO  utils.WDListener - use sendKeys input---> [91t7ud]
+13:15:38.408 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:38.436 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7e741d6b
+13:15:38.438 [main] INFO  utils.WDListener - use sendKeys input---> [null]
+13:15:38.439 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:38.469 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@370a935f
+13:15:38.471 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:38.471 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:38.514 [main] INFO  utils.WDListener - click on the element -->button
+13:15:38.515 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Price is required ']
+13:15:38.525 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:38.537 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestWithEmptyPrice()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:41.525 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:41.526 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:41.580 [main] INFO  utils.WDListener - click on the element -->a
+13:15:41.580 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:41.649 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@28d97205
+13:15:41.650 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:41.650 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:41.685 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@10bcbbed
+13:15:41.687 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:41.687 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:41.726 [main] INFO  utils.WDListener - click on the element -->a
+13:15:41.727 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:41.756 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1248f83
+13:15:41.758 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:41.758 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:41.787 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2cfd9b0a
+13:15:41.789 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:41.789 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:41.815 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4281a26f
+13:15:41.817 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:41.817 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:41.842 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5cea47a1
+13:15:41.844 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:41.844 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:41.869 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@24fc9aa5
+13:15:41.871 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:41.871 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:41.878 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:41.886 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:41.892 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:41.910 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:41.933 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4244e477
+13:15:41.935 [main] INFO  utils.WDListener - use sendKeys input---> [2]
+13:15:41.935 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:41.967 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3872867d
+13:15:41.970 [main] INFO  utils.WDListener - use sendKeys input---> [A]
+13:15:41.970 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:41.996 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7d1cfe97
+13:15:41.998 [main] INFO  utils.WDListener - use sendKeys input---> [uu9a7l]
+13:15:41.999 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:42.026 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@24e31f06
+13:15:42.029 [main] INFO  utils.WDListener - use sendKeys input---> [-1.3]
+13:15:42.029 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:42.060 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@504274c1
+13:15:42.062 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:42.063 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:42.099 [main] INFO  utils.WDListener - click on the element -->button
+13:15:42.099 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Price must be positive ']
+13:15:42.110 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:42.117 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestWithNegativePrice()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:44.046 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:44.046 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:44.089 [main] INFO  utils.WDListener - click on the element -->a
+13:15:44.089 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:44.178 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@32d8e58d
+13:15:44.180 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:44.181 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:44.330 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@12948e7a
+13:15:44.333 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:44.333 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:44.375 [main] INFO  utils.WDListener - click on the element -->a
+13:15:44.376 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:44.403 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@42684d86
+13:15:44.404 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:44.404 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:44.431 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3dd27116
+13:15:44.434 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:44.434 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:44.460 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1e487d57
+13:15:44.462 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:44.462 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:44.487 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1fe2c5ad
+13:15:44.489 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:44.489 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:44.519 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@1bca9b64
+13:15:44.521 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:44.521 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:44.530 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:44.538 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:44.546 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:44.570 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:44.597 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@281028ce
+13:15:44.601 [main] INFO  utils.WDListener - use sendKeys input---> [1]
+13:15:44.601 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:44.629 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4f93a8f6
+13:15:44.631 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:44.631 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:44.659 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3615f8d9
+13:15:44.661 [main] INFO  utils.WDListener - use sendKeys input---> [gbg5t6]
+13:15:44.661 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:44.688 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4f2a9903
+13:15:44.691 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:44.691 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:44.724 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3dcf6026
+13:15:44.726 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:44.726 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:44.759 [main] INFO  utils.WDListener - click on the element -->button
+13:15:44.759 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Car must have min 2 seat ']
+13:15:44.769 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:44.777 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestWithSeatsLessThanMinimum()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:47.518 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:47.519 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:47.559 [main] INFO  utils.WDListener - click on the element -->a
+13:15:47.559 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:47.626 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7af2ee23
+13:15:47.628 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:47.628 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:47.659 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5cf39df6
+13:15:47.661 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:47.661 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:47.703 [main] INFO  utils.WDListener - click on the element -->a
+13:15:47.704 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:47.734 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@49bf5ec8
+13:15:47.736 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:47.736 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:47.761 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@28705150
+13:15:47.764 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:47.764 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:47.791 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@230e163b
+13:15:47.794 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:47.794 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:47.817 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5a2297d7
+13:15:47.819 [main] INFO  utils.WDListener - use sendKeys input---> [-1]
+13:15:47.819 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:47.845 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@4df54c1
+13:15:47.847 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:47.847 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:47.854 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:47.862 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:47.871 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:47.890 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:47.914 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@65852d05
+13:15:47.916 [main] INFO  utils.WDListener - use sendKeys input---> [4]
+13:15:47.916 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:47.947 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@129b0ed
+13:15:47.950 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:47.951 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:47.977 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@72e4ffa2
+13:15:47.980 [main] INFO  utils.WDListener - use sendKeys input---> [1w59a6]
+13:15:47.980 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:48.006 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7cb4d4ee
+13:15:48.008 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:48.009 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:48.038 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5f14eb51
+13:15:48.042 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:48.042 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:48.072 [main] INFO  utils.WDListener - click on the element -->button
+13:15:48.072 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Wrong year ']
+13:15:48.090 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:48.097 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarNegativeTestWrongYear()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:51.025 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:51.026 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:51.072 [main] INFO  utils.WDListener - click on the element -->a
+13:15:51.073 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:51.151 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@70a3b
+13:15:51.153 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:51.153 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:51.185 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@623c9988
+13:15:51.186 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:51.186 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:51.228 [main] INFO  utils.WDListener - click on the element -->a
+13:15:51.229 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:51.259 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@65013d71
+13:15:51.261 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:51.261 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:51.288 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@22cca101
+13:15:51.291 [main] INFO  utils.WDListener - use sendKeys input---> [4534]
+13:15:51.291 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:51.318 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@292b7a02
+13:15:51.320 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:51.321 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:51.345 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2ac00dc9
+13:15:51.347 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:51.348 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:51.373 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@20ee660b
+13:15:51.375 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:51.375 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:51.382 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:51.389 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:51.396 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:51.414 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:51.436 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4557723a
+13:15:51.438 [main] INFO  utils.WDListener - use sendKeys input---> [4]
+13:15:51.438 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:51.474 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4b8466c2
+13:15:51.476 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:51.476 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:51.503 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6c37c36
+13:15:51.504 [main] INFO  utils.WDListener - use sendKeys input---> [j858un]
+13:15:51.505 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:51.533 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7d453075
+13:15:51.537 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:51.537 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:51.567 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2f53e07d
+13:15:51.570 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:51.570 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:51.610 [main] INFO  utils.WDListener - click on the element -->button
+13:15:51.610 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarPositiveTest()[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:54.669 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:54.670 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:54.717 [main] INFO  utils.WDListener - click on the element -->a
+13:15:54.717 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:54.786 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1d4b0a07
+13:15:54.789 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:54.789 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:54.816 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3f13720f
+13:15:54.818 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:54.818 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:54.863 [main] INFO  utils.WDListener - click on the element -->a
+13:15:54.864 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:54.895 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@40cd02fc
+13:15:54.896 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:54.897 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:54.921 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@66ca8882
+13:15:54.924 [main] INFO  utils.WDListener - use sendKeys input---> [DP Car]
+13:15:54.925 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:54.951 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6a94bd69
+13:15:54.953 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:54.953 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:54.979 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@135f760a
+13:15:54.980 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:54.981 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:55.006 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@67e12e28
+13:15:55.008 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:55.008 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:55.016 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:55.027 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:55.034 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:55.052 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:55.076 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5b6637f3
+13:15:55.087 [main] INFO  utils.WDListener - use sendKeys input---> [4]
+13:15:55.087 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:55.118 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@54418834
+13:15:55.120 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:55.120 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:55.147 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1926806c
+13:15:55.151 [main] INFO  utils.WDListener - use sendKeys input---> [llw52d]
+13:15:55.151 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:55.185 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1b5e6983
+13:15:55.188 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:55.189 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:55.223 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@75eca6d8
+13:15:55.227 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:55.228 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:55.271 [main] INFO  utils.WDListener - click on the element -->button
+13:15:55.272 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarPositiveTestDataProvider(dto.Car)[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:15:58.522 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:15:58.524 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:15:58.588 [main] INFO  utils.WDListener - click on the element -->a
+13:15:58.588 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:15:58.685 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6a16ee0d
+13:15:58.687 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:15:58.687 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:15:58.726 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@16c6d5a2
+13:15:58.731 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:15:58.731 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:15:58.778 [main] INFO  utils.WDListener - click on the element -->a
+13:15:58.779 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:15:58.807 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4177d427
+13:15:58.809 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:15:58.809 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:15:58.835 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@828e2d8
+13:15:58.837 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:15:58.837 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:15:58.864 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@56d189d0
+13:15:58.867 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:15:58.867 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:15:58.892 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1ee04ff6
+13:15:58.894 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:15:58.894 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:58.919 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@f53db1a
+13:15:58.921 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:15:58.921 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:58.928 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:58.934 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:58.942 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:15:58.960 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:15:58.991 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2f95ce11
+13:15:58.999 [main] INFO  utils.WDListener - use sendKeys input---> [4]
+13:15:59.000 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:15:59.030 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@40032b7b
+13:15:59.032 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:15:59.032 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:15:59.061 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6ea0dfaa
+13:15:59.063 [main] INFO  utils.WDListener - use sendKeys input---> [wuujuq]
+13:15:59.063 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:15:59.097 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@35ab0bf3
+13:15:59.101 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:15:59.101 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:15:59.132 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5988e36e
+13:15:59.135 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:15:59.135 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:15:59.169 [main] INFO  utils.WDListener - click on the element -->button
+13:15:59.169 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarPositiveTestDataProvider(dto.Car)[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:16:07.387 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:07.390 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:16:07.430 [main] INFO  utils.WDListener - click on the element -->a
+13:16:07.430 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:07.507 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@427c9a13
+13:16:07.509 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:16:07.509 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:07.537 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@109fff4a
+13:16:07.539 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:16:07.539 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Let the car work ']
+13:16:07.584 [main] INFO  utils.WDListener - click on the element -->a
+13:16:07.584 [main] INFO  utils.WDListener - find element with locator --> By.id: pickUpPlace
+13:16:07.616 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5e537465
+13:16:07.618 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:16:07.618 [main] INFO  utils.WDListener - find element with locator --> By.id: make
+13:16:07.639 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@29511cf9
+13:16:07.641 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:16:07.641 [main] INFO  utils.WDListener - find element with locator --> By.id: model
+13:16:07.670 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2c841ac4
+13:16:07.672 [main] INFO  utils.WDListener - use sendKeys input---> [Astra]
+13:16:07.672 [main] INFO  utils.WDListener - find element with locator --> By.id: year
+13:16:07.696 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3d7d920b
+13:16:07.698 [main] INFO  utils.WDListener - use sendKeys input---> [2025]
+13:16:07.698 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:16:07.727 [main] INFO  utils.WDListener - use sendKeys  select-->[Ljava.lang.CharSequence;@3b25ce5e
+13:16:07.729 [main] INFO  utils.WDListener - use sendKeys select---> [Diesel]
+13:16:07.729 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:16:07.735 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:16:07.743 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:16:07.750 [main] INFO  utils.WDListener - find element with locator --> By.id: fuel
+13:16:07.768 [main] INFO  utils.WDListener - find element with locator --> By.id: seats
+13:16:07.792 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4537c9f8
+13:16:07.795 [main] INFO  utils.WDListener - use sendKeys input---> [4]
+13:16:07.795 [main] INFO  utils.WDListener - find element with locator --> By.id: class
+13:16:07.832 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@65448932
+13:16:07.834 [main] INFO  utils.WDListener - use sendKeys input---> [economy]
+13:16:07.834 [main] INFO  utils.WDListener - find element with locator --> By.id: serialNumber
+13:16:07.858 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@69780093
+13:16:07.861 [main] INFO  utils.WDListener - use sendKeys input---> [z3jnml]
+13:16:07.861 [main] INFO  utils.WDListener - find element with locator --> By.id: price
+13:16:07.888 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7ce58c1c
+13:16:07.891 [main] INFO  utils.WDListener - use sendKeys input---> [25.5]
+13:16:07.891 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //input[@type='file']
+13:16:07.922 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1988e095
+13:16:07.924 [main] INFO  utils.WDListener - use sendKeys input---> [/Users/aleksandrkarpov/IlCarro/src/test/resources/photos/IMG_0467.PNG]
+13:16:07.924 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:16:07.967 [main] INFO  utils.WDListener - click on the element -->button
+13:16:07.967 [main] INFO  utils.TestNGListener - success test -- AddNewCarTest.addNewCarPositiveTestDataProvider(dto.Car)[pri:0, instance:ui_tests.AddNewCarTest@46d59067]
+13:16:11.434 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:11.437 [main] INFO  utils.TestNGListener - success test -- HomeTests.firstTest()[pri:0, instance:ui_tests.HomeTests@4ef74c30]
+13:16:14.399 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:14.401 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:16:14.439 [main] INFO  utils.WDListener - click on the element -->a
+13:16:14.443 [main] INFO  manager.ApplicationManager - start data -- UserLombok(username=, password=Password123!, firstName=null, lastName=null)
+13:16:14.443 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:14.474 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@2ee91bdf
+13:16:14.475 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:16:14.475 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:14.545 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4f142cbd
+13:16:14.546 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:16:14.547 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[text()='Y’alla!']
+13:16:14.585 [main] INFO  utils.WDListener - click on the element -->button
+13:16:14.585 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Email is required ']
+13:16:14.600 [main] INFO  utils.TestNGListener - success test -- LogInTests.loginNegativeTestEmptyEmail()[pri:0, instance:ui_tests.LogInTests@264f218]
+13:16:17.902 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:17.902 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:16:17.949 [main] INFO  utils.WDListener - click on the element -->a
+13:16:17.950 [main] INFO  manager.ApplicationManager - start data -- UserLombok(username=, password=, firstName=null, lastName=null)
+13:16:17.950 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:17.984 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@71b01319
+13:16:17.986 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:16:17.986 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:18.015 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@6d543ec2
+13:16:18.017 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:16:18.017 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[text()='Y’alla!']
+13:16:18.052 [main] INFO  utils.WDListener - click on the element -->button
+13:16:18.052 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Email is required ']
+13:16:18.063 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Password is required ']
+13:16:18.074 [main] INFO  utils.TestNGListener - success test -- LogInTests.loginNegativeTestEmptyEmailAndPassword()[pri:0, instance:ui_tests.LogInTests@264f218]
+13:16:21.229 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:21.230 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:16:21.276 [main] INFO  utils.WDListener - click on the element -->a
+13:16:21.276 [main] INFO  manager.ApplicationManager - start data -- UserLombok(username=bilbo33_baggins_12345@mail.com, password=, firstName=null, lastName=null)
+13:16:21.276 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:21.363 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7e864a8c
+13:16:21.365 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:16:21.365 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:21.402 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3aee72d8
+13:16:21.404 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:16:21.404 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[text()='Y’alla!']
+13:16:21.439 [main] INFO  utils.WDListener - click on the element -->button
+13:16:21.439 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()=' Password is required ']
+13:16:21.456 [main] INFO  utils.TestNGListener - success test -- LogInTests.loginNegativeTestEmptyPassword()[pri:0, instance:ui_tests.LogInTests@264f218]
+13:16:24.849 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:24.850 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:16:24.910 [main] INFO  utils.WDListener - click on the element -->a
+13:16:24.912 [main] INFO  manager.ApplicationManager - start data -- UserLombok(username=5oaxfv@bk.ru, password=Password123!, firstName=null, lastName=null)
+13:16:24.912 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:24.986 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@496101d1
+13:16:24.989 [main] INFO  utils.WDListener - use sendKeys input---> [5oaxfv@bk.ru]
+13:16:24.989 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:25.022 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@597ef918
+13:16:25.025 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:16:25.025 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[text()='Y’alla!']
+13:16:25.069 [main] INFO  utils.WDListener - click on the element -->button
+13:16:25.069 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:25.074 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:25.334 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:25.589 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:25.849 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:26.110 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:26.126 [main] INFO  utils.TestNGListener - success test -- LogInTests.loginNegativeTestUnregUser()[pri:0, instance:ui_tests.LogInTests@264f218]
+13:16:28.950 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:28.953 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:16:28.994 [main] INFO  utils.WDListener - click on the element -->a
+13:16:28.994 [main] INFO  manager.ApplicationManager - start data -- UserLombok(username=0bpyi5, password=Password123!, firstName=null, lastName=null)
+13:16:28.994 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:29.070 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@16d4757f
+13:16:29.072 [main] INFO  utils.WDListener - use sendKeys input---> [0bpyi5]
+13:16:29.072 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:29.104 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@453ff774
+13:16:29.106 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:16:29.106 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[text()='Y’alla!']
+13:16:29.141 [main] INFO  utils.WDListener - click on the element -->button
+13:16:29.141 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[text()="It'snot look like email"]
+13:16:29.156 [main] INFO  utils.TestNGListener - success test -- LogInTests.loginNegativeTestWithInvalidEmail()[pri:0, instance:ui_tests.LogInTests@264f218]
+13:16:32.664 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:32.666 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:16:32.709 [main] INFO  utils.WDListener - click on the element -->a
+13:16:32.709 [main] INFO  manager.ApplicationManager - start data -- UserLombok(username=bilbo33_baggins_12345@mail.com, password=???, firstName=null, lastName=null)
+13:16:32.709 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:32.789 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3266c7cf
+13:16:32.792 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo33_baggins_12345@mail.com]
+13:16:32.792 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:32.821 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4460edf
+13:16:32.822 [main] INFO  utils.WDListener - use sendKeys input---> [???]
+13:16:32.823 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[text()='Y’alla!']
+13:16:32.860 [main] INFO  utils.WDListener - click on the element -->button
+13:16:32.860 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:32.866 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:33.125 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:33.386 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:33.649 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:33.914 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:33.930 [main] INFO  utils.TestNGListener - success test -- LogInTests.loginNegativeTestWithInvalidPassword()[pri:0, instance:ui_tests.LogInTests@264f218]
+13:16:37.278 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:37.281 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Log in ']
+13:16:37.328 [main] INFO  utils.WDListener - click on the element -->a
+13:16:37.329 [main] INFO  manager.ApplicationManager - start data -- UserLombok(username=bilbo_baggins_12345@mail.com, password=Password123!, firstName=null, lastName=null)
+13:16:37.329 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:37.406 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@14f1db20
+13:16:37.408 [main] INFO  utils.WDListener - use sendKeys input---> [bilbo_baggins_12345@mail.com]
+13:16:37.408 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:37.437 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1cf45f46
+13:16:37.439 [main] INFO  utils.WDListener - use sendKeys input---> [Password123!]
+13:16:37.439 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[text()='Y’alla!']
+13:16:37.476 [main] INFO  utils.WDListener - click on the element -->button
+13:16:37.476 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:37.486 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:37.744 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:38.002 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:38.260 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:38.522 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:38.777 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:16:38.789 [main] INFO  utils.TestNGListener - success test -- LogInTests.loginPositiveTestLombok()[pri:0, instance:ui_tests.LogInTests@264f218]
+13:16:42.091 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:42.091 [main] INFO  utils.WDListener - find element with locator --> By.id: city
+13:16:42.163 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7efcdcde
+13:16:42.166 [main] INFO  utils.WDListener - use sendKeys input---> [Haifa]
+13:16:42.167 [main] INFO  utils.WDListener - find element with locator --> By.id: dates
+13:16:42.200 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@780ccdc9
+13:16:42.202 [main] INFO  utils.WDListener - use sendKeys input---> [7/25/2025 / 8/25/2025]
+13:16:42.202 [main] INFO  utils.TestNGListener - success test -- SearchTests.searchPositiveTest()[pri:0, instance:ui_tests.SearchTests@64ec96c6]
+13:16:48.142 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:48.145 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Sign up ']
+13:16:48.209 [main] INFO  utils.WDListener - click on the element -->a
+13:16:48.214 [main] INFO  utils.WDListener - find element with locator --> By.id: name
+13:16:48.329 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@60af08b2
+13:16:48.331 [main] INFO  utils.WDListener - use sendKeys input---> [Sherlock2]
+13:16:48.331 [main] INFO  utils.WDListener - find element with locator --> By.id: lastName
+13:16:48.363 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@794a3410
+13:16:48.364 [main] INFO  utils.WDListener - use sendKeys input---> [Holmes]
+13:16:48.364 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:48.392 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@4b76a0f4
+13:16:48.396 [main] INFO  utils.WDListener - use sendKeys input---> [zmkp5n@gmail.com]
+13:16:48.396 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:48.426 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@26e199ed
+13:16:48.431 [main] INFO  utils.WDListener - use sendKeys input---> [Test777@]
+13:16:48.431 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:16:48.459 [main] INFO  utils.WDListener - click on the element -->button
+13:16:48.459 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:16:48.473 [main] INFO  utils.TestNGListener - success test -- SignUpTests.signUpNegativeTestWithoutCheckbox()[pri:0, instance:ui_tests.SignUpTests@2f666ebb]
+13:16:51.357 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:51.357 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Sign up ']
+13:16:51.408 [main] INFO  utils.WDListener - click on the element -->a
+13:16:51.409 [main] INFO  utils.WDListener - find element with locator --> By.id: name
+13:16:51.487 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1df1bd44
+13:16:51.489 [main] INFO  utils.WDListener - use sendKeys input---> [Sherlock]
+13:16:51.489 [main] INFO  utils.WDListener - find element with locator --> By.id: lastName
+13:16:51.522 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@400c0d26
+13:16:51.524 [main] INFO  utils.WDListener - use sendKeys input---> [Holmes]
+13:16:51.524 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:51.551 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@71af3c7
+13:16:51.553 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:16:51.553 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:51.584 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@42e74fa3
+13:16:51.586 [main] INFO  utils.WDListener - use sendKeys input---> [Test777@]
+13:16:51.586 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:16:51.598 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:16:51.616 [Forwarding actions on session 906a3f3e0475efb0385692423e2d3341 to remote] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:16:51.744 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:16:51.779 [main] INFO  utils.WDListener - click on the element -->button
+13:16:51.806 [main] INFO  utils.TestNGListener - success test -- SignUpTests.signUpNegativeTestWithoutEmail()[pri:0, instance:ui_tests.SignUpTests@2f666ebb]
+13:16:54.730 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:54.731 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Sign up ']
+13:16:54.792 [main] INFO  utils.WDListener - click on the element -->a
+13:16:54.793 [main] INFO  utils.WDListener - find element with locator --> By.id: name
+13:16:54.873 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7f37f6b6
+13:16:54.875 [main] INFO  utils.WDListener - use sendKeys input---> [Sherlock]
+13:16:54.876 [main] INFO  utils.WDListener - find element with locator --> By.id: lastName
+13:16:54.903 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@140e2d82
+13:16:54.905 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:16:54.905 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:54.941 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@78e5b18
+13:16:54.943 [main] INFO  utils.WDListener - use sendKeys input---> [lygrol@bk.ru]
+13:16:54.943 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:54.973 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@46ac9125
+13:16:54.976 [main] INFO  utils.WDListener - use sendKeys input---> [Test777@]
+13:16:54.976 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:16:54.987 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:16:54.996 [Forwarding actions on session 17c82ad4406bfc11c47d1e14fabc8904 to remote] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:16:55.118 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:16:55.148 [main] INFO  utils.WDListener - click on the element -->button
+13:16:55.176 [main] INFO  utils.TestNGListener - success test -- SignUpTests.signUpNegativeTestWithoutLastName()[pri:0, instance:ui_tests.SignUpTests@2f666ebb]
+13:16:58.290 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:16:58.294 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Sign up ']
+13:16:58.336 [main] INFO  utils.WDListener - click on the element -->a
+13:16:58.338 [main] INFO  utils.WDListener - find element with locator --> By.id: name
+13:16:58.374 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@16c2c396
+13:16:58.376 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:16:58.376 [main] INFO  utils.WDListener - find element with locator --> By.id: lastName
+13:16:58.440 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@775429c8
+13:16:58.442 [main] INFO  utils.WDListener - use sendKeys input---> [Holmes]
+13:16:58.442 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:16:58.476 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@765cb6c1
+13:16:58.483 [main] INFO  utils.WDListener - use sendKeys input---> [fi1qzz@bk.ru]
+13:16:58.483 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:16:58.514 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@66113b7c
+13:16:58.517 [main] INFO  utils.WDListener - use sendKeys input---> [Test777@]
+13:16:58.517 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:16:58.528 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:16:58.537 [Forwarding actions on session 0a311db3e5f0e9db32c143f7e1880c5e to remote] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:16:58.660 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:16:58.695 [main] INFO  utils.WDListener - click on the element -->button
+13:16:58.714 [main] INFO  utils.TestNGListener - success test -- SignUpTests.signUpNegativeTestWithoutName()[pri:0, instance:ui_tests.SignUpTests@2f666ebb]
+13:17:01.289 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:17:01.289 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Sign up ']
+13:17:01.333 [main] INFO  utils.WDListener - click on the element -->a
+13:17:01.334 [main] INFO  utils.WDListener - find element with locator --> By.id: name
+13:17:01.423 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7c2b2b56
+13:17:01.425 [main] INFO  utils.WDListener - use sendKeys input---> [Sherlock]
+13:17:01.425 [main] INFO  utils.WDListener - find element with locator --> By.id: lastName
+13:17:01.459 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@44d83a12
+13:17:01.461 [main] INFO  utils.WDListener - use sendKeys input---> [Holmes]
+13:17:01.461 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:17:01.491 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@1e954b94
+13:17:01.493 [main] INFO  utils.WDListener - use sendKeys input---> [iqbj98@gmail.com]
+13:17:01.493 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:17:01.520 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@17236e87
+13:17:01.522 [main] INFO  utils.WDListener - use sendKeys input---> []
+13:17:01.522 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:17:01.536 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:17:01.546 [Forwarding actions on session fa7b44181798e81b0c73083555d0e351 to remote] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:17:01.671 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:17:01.713 [main] INFO  utils.WDListener - click on the element -->button
+13:17:01.732 [main] INFO  utils.TestNGListener - success test -- SignUpTests.signUpNegativeTestWithoutPassword()[pri:0, instance:ui_tests.SignUpTests@2f666ebb]
+13:17:04.650 [main] INFO  utils.WDListener - open page -->https://ilcarro.web.app/search
+13:17:04.650 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //a[text()=' Sign up ']
+13:17:04.699 [main] INFO  utils.WDListener - click on the element -->a
+13:17:04.699 [main] INFO  utils.WDListener - find element with locator --> By.id: name
+13:17:04.776 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@3c6c7782
+13:17:04.779 [main] INFO  utils.WDListener - use sendKeys input---> [Sherlock2]
+13:17:04.779 [main] INFO  utils.WDListener - find element with locator --> By.id: lastName
+13:17:04.806 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@9091a0f
+13:17:04.818 [main] INFO  utils.WDListener - use sendKeys input---> [Holmes]
+13:17:04.818 [main] INFO  utils.WDListener - find element with locator --> By.id: email
+13:17:04.848 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@7991e022
+13:17:04.851 [main] INFO  utils.WDListener - use sendKeys input---> [bzw5kz@gmail.com]
+13:17:04.851 [main] INFO  utils.WDListener - find element with locator --> By.id: password
+13:17:04.884 [main] INFO  utils.WDListener - use sendKeys  input-->[Ljava.lang.CharSequence;@5f0d1a0d
+13:17:04.886 [main] INFO  utils.WDListener - use sendKeys input---> [Test777@]
+13:17:04.886 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:17:04.897 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:17:04.905 [Forwarding actions on session 9bb5de1bb0fab70b29f78731122ab033 to remote] INFO  utils.WDListener - find element with locator --> By.xpath: //label[@for='terms-of-use']
+13:17:05.030 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //button[@type='submit']
+13:17:05.071 [main] INFO  utils.WDListener - click on the element -->button
+13:17:05.071 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:17:05.078 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:17:05.337 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:17:05.593 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:17:05.851 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:17:06.109 [main] INFO  utils.WDListener - find element with locator --> By.xpath: //div[@class='dialog-container']
+13:17:06.127 [main] INFO  utils.TestNGListener - success test -- SignUpTests.signUpPositiveTest()[pri:0, instance:ui_tests.SignUpTests@2f666ebb]
+13:17:06.128 [main] INFO  utils.TestNGListener - stop testing -- Fri Mar 06 13:17:06 CET 2026==========
